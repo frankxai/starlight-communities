@@ -19,7 +19,7 @@ Most tutorials stop at the easy five-minute prompt. Here we focus on what happen
 You do not need to read every room in the sidebar. Choose one path below based on what you are working on this month:
 
 1. **Software and AI systems**  
-   Work through the hands-on module on timeout recovery and idempotent tool calls ([Starlight Intelligence Academy](https://starlightintelligence.academy/)). (*Note: `FLAGSHIP-01` is staged in repo for Academy deployment; start immediately with the matching live timeout exercise in [Field Notes](https://starlight-intelligence.circle.so/c/field-notes/frontier-workshop-timeout).* )
+   Work through the guided module on timeout recovery and idempotent tool calls ([Designing Reliable Tool-Calling Agents](https://starlightintelligence.academy/academy/reliable-tool-agents)). (*Note: `FLAGSHIP-01` route is staged in draft PR for deployment; start immediately with the matching live timeout exercise in [Field Notes](https://starlight-intelligence.circle.so/c/field-notes/frontier-workshop-timeout).* )
 
 2. **Workflows at work or in a small team**  
    Read [Field Notes](https://starlight-intelligence.circle.so/c/field-notes) for concrete teardown posts showing how members turn recurring manual tasks into clean checklists and small local scripts before deciding what software to automate.
