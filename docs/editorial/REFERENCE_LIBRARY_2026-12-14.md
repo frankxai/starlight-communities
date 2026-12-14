@@ -1,8 +1,9 @@
 # External Reference Library & Derived Editorial Principles
 
-**Version:** `2.0.0`  
+**Version:** `2.1.0`  
 **Compiled:** 2026-12-14  
 **Changelog:**  
+- `v2.1.0 (2026-12-14)`: Added **Category 6: Interactive Explainers & Music Craft Pedagogy** (Ableton Learning Music `1.17`, Bartosz Ciechanowski `1.18`, Josh W. Comeau `1.19`, Nicky Case `1.20`) to guide interactive labs and `Music Academy`.
 - `v2.0.0 (2026-12-14)`: Grouped into the 5 canonical categories (AI Labs, Educational Organizations, Product Companies, Founder Essays, Successful Communities) and added Vercel Next.js Learn (`1.13`), Paul Graham *Write Simply* (`1.14`), fast.ai Discourse Forums (`1.15`), and Hugging Face Hub Pull Requests & Discussions (`1.16`).
 - `v1.0.0 (2026-12-14)`: Initial 12 primary benchmark organizations and 10 derived Starlight editorial principles.
 
@@ -20,10 +21,11 @@
 | **3. Product Companies** | Linear Method (`1.9`), Stripe Press & Docs (`1.10`), Vercel Next.js Learn (`1.13`) | Anti-jargon clarity, human+machine dual ergonomics (`/llms.txt`), build-one-app progressive chapters |
 | **4. Founder Essays** | Y Combinator Startup School (`1.8`), Every (`1.11`), Paul Graham (`1.14`) | Direct plain English, signed first-person tool tests, stripping pretense to transmit ideas cleanly |
 | **5. Successful Communities** | The Creative Independent (`1.12`), fast.ai Forums (`1.15`), Hugging Face Hub Discussions (`1.16`) | Process-first creator respect, searchable Discourse moderation norms, artifact-attached PR/discussion threads |
+| **6. Interactive Explainers & Music Craft** | Ableton Learning Music (`1.17`), Bartosz Ciechanowski (`1.18`), Josh W. Comeau (`1.19`), Nicky Case (`1.20`) | Play-first step grids, layer-by-layer mechanical sandboxes, slider-driven intuition, explorable game-theory simulations |
 
 ---
 
-## 1. Benchmark Organizations (16 Primary Sources Retrieved 2026-12-14)
+## 1. Benchmark Organizations (20 Primary Sources Retrieved 2026-12-14)
 
 ### 1.1 Anthropic Engineering
 - **Exact URLs:**
@@ -218,6 +220,51 @@
 - **Why it works:** Community contribution stays grounded in inspectable files (configs, model cards, benchmarks) instead of abstract debate.
 - **What transfers to Starlight:** Attach Academy clinics, prompt reviews, and skills audits directly to concrete repository artifacts, PR SHAs, and reproducible diffs.
 - **What NOT to copy:** Exposing raw commit diffs inside beginner or creator rooms without plain-language orientation.
+
+### 1.17 Ableton Learning Music *(Added in v2.1.0)*
+- **Exact URL:** `https://learningmusic.ableton.com/`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** Beginners and practicing creators learning rhythm, pitch, scales, chords, basslines, melodies, and arrangement in a browser with zero DAW setup.
+- **Editorial & educational principles demonstrated:**
+  - **Ears-on sound before theory terms:** Learners trigger beat grids and pitched patterns immediately, then learn vocabulary like backbeats, triads, and modes only after hearing the contrast.
+  - **Sequential building-block chapters:** Moves from *Get Started* -> *Beats* -> *Notes and Scales* -> *Chords* -> *Basslines* -> *Melodies* -> *Song Structure* -> open *Playground*.
+  - **Famous track studies inside lessons:** Anchors intervals and grooves in recognizable songs before inviting free experimentation.
+- **Why it works:** Zero hardware barrier and instant auditory feedback replace dry conservatory notation drills with creative flow inside 60 seconds.
+- **What transfers to Starlight:** Core pedagogical blueprint for `Music Academy` and `audio-music-lab-production`: pair every concept with playable stem pairs or rhythmic comparisons before abstract theory.
+- **What NOT to copy:** Copying proprietary Ableton synth UI textures instead of clean Starlight/GenCreator audio studio components.
+
+### 1.18 Bartosz Ciechanowski (*Interactive Engineering Essays*) *(Added in v2.1.0)*
+- **Exact URL:** `https://ciechanow.ski/`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** Curious builders and engineers seeking deep first-principles intuition for complex physical and mathematical systems (Mechanical Watch, Airfoil, Bicycle, GPS).
+- **Editorial & educational principles demonstrated:**
+  - **Layer-by-layer progressive disassembly:** Begins with a plain visual system, lets the reader drag sliders and toggle forces directly inline with prose, and builds up complexity step by step.
+  - **Prose coupled tightly to visual geometry:** Never dumps a wall of formulas detached from the diagram; the reader manipulates the component described in that exact paragraph.
+- **Why it works:** Interactive physical causality turns invisible timing, pressure, or signal bugs into concrete spatial intuition.
+- **What transfers to Starlight:** Use inspectable state-transition visuals and stepped breakdowns (`learning-creative-director`) wherever concurrency, timeouts, or agent loops create mental-model confusion.
+- **What NOT to copy:** Heavy custom WebGL/physics engine engineering on routine weekly blog posts where static crisp SVG diagrams teach cleanly in a fraction of the build budget.
+
+### 1.19 Josh W. Comeau (*Interactive CSS & React Guides*) *(Added in v2.1.0)*
+- **Exact URL:** `https://www.joshwcomeau.com/css/interactive-guide-to-css-transitions/`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** JavaScript developers building front-end interfaces who want intuitive mastery over layout algorithms, timing functions (`cubic-bezier`, `linear()`), and accessible motion.
+- **Editorial & educational principles demonstrated:**
+  - **Live parameter playgrounds embedded inside prose:** Readers tweak timing curves, frame rates, and CSS properties directly in-page to build intuition before memorizing API syntax.
+  - **Warm, encouraging practitioner register:** Candidly explains why CSS defaults trip up JS programmers, never shaming learners while keeping technical accuracy sharp (including `prefers-reduced-motion`).
+- **Why it works:** Bridges mental gaps between imperative code logic and declarative/visual rules without talking down to experienced developers.
+- **What transfers to Starlight:** Model Academy UI/frontend guides and `socratic-learner-coach` explanations after Comeau's blend of warm developer empathy, editable micro-experiments, and accessibility defaults.
+- **What NOT to copy:** Over-ornamented playful widgets inside institutional governance (`Operator`) documentation.
+
+### 1.20 Nicky Case (*Explorable Explanations*) *(Added in v2.1.0)*
+- **Exact URL:** `https://ncase.me/`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** General learners exploring game theory, systems dynamics, trust networks, and feedback loops through short participatory simulations (*The Evolution of Trust*, *Parable of the Polygons*).
+- **Editorial & educational principles demonstrated:**
+  - **Play-first hypothesis testing:** Lets readers adjust rules (mistake probability, incentives, cooperation vs defection) and watch emergent community behavior play out in seconds.
+  - **Open, remixable spirit:** Public-domain simulations built to spark shared discussion and curiosity rather than passive lecturing.
+- **Why it works:** Seeing a system misbehave under changed incentives convinces a learner far faster than reading five pages warning against that failure mode.
+- **What transfers to Starlight:** Teach community design, agent coordination loops, and tool safety gates by letting students trigger edge cases (`starter/` failure runs, simulation sandboxes) before explaining rules.
+- **What NOT to copy:** Cartoon narrative metaphors inside sober security/compliance checklists.
 
 ---
 
