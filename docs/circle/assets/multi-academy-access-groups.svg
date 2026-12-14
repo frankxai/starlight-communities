@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="ag-title ag-desc">
+  <title id="ag-title">Starlight Multi-Academy Access Group Architecture</title>
+  <desc id="ag-desc">Diagram showing member routing tags feeding 4 Open Lobby spaces and 5 Secret Access Groups, where each Access Group unlocks its own Academy course plus focused working spaces, leaving 13 slots free inside the 30-space Circle Business cap for invited faculty Academies.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0E1015; }
+      .panel { fill: #161922; stroke: #2D3343; stroke-width: 1.5; rx: 12; }
+      .panel-gold { fill: #1B1812; stroke: #D49B35; stroke-width: 1.8; rx: 12; }
+      .panel-green { fill: #131F1A; stroke: #48A87A; stroke-width: 1.8; rx: 12; }
+      .panel-blue { fill: #131B26; stroke: #5E98E6; stroke-width: 1.8; rx: 12; }
+      .h1 { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 21px; font-weight: 700; fill: #F4F1EA; }
+      .sub { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 13px; fill: #B7B2A8; }
+      .h2 { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #F4F1EA; }
+      .body { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 12.2px; fill: #C8C4BA; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 11.2px; fill: #F3C468; }
+      .badge { fill: #252A36; stroke: #3E4659; stroke-width: 1; rx: 6; }
+      .badge-gold { fill: #2C2210; stroke: #D49B35; stroke-width: 1; rx: 6; }
+      .badge-green { fill: #142B20; stroke: #48A87A; stroke-width: 1; rx: 6; }
+      .btxt { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600; fill: #E7DEC8; }
+      .btxt-gold { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600; fill: #F3C468; }
+      .btxt-green { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600; fill: #7BE0AF; }
+      .arrow { stroke: #6D778B; stroke-width: 1.8; fill: none; marker-end: url(#arr); }
+      .arrow-gold { stroke: #D49B35; stroke-width: 2; fill: none; marker-end: url(#arr-gold); }
+    </style>
+    <marker id="arr" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#6D778B" />
+    </marker>
+    <marker id="arr-gold" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#D49B35" />
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1200" height="720" rx="14" />
+
+  <!-- Title -->
+  <text x="40" y="48" class="h1">Keep-and-Gate Multi-Academy Architecture (17 Used + 13 Reserve / 30 Business Cap)</text>
+  <text x="40" y="72" class="sub">Keep every purposeful room. Hide specialist tracks behind Secret Access Groups so newcomers see 4 clean rooms + their own Academy.</text>
+
+  <!-- Column 1: Entry & Member Tags -->
+  <rect x="40" y="106" width="260" height="506" class="panel" />
+  <text x="60" y="136" class="h2">1. Member Routing Tags</text>
+  <text x="60" y="156" class="body">Members hold 1+ tags; tags unlock</text>
+  <text x="60" y="173" class="body">Secret Access Groups cleanly.</text>
+
+  <rect x="60" y="194" width="220" height="66" class="panel-green" />
+  <text x="74" y="216" class="h2">Open Lobby (All Members)</text>
+  <text x="74" y="234" class="body">1. Welcome to Starlight</text>
+  <text x="74" y="250" class="body">2. Introductions · 3. Field Notes</text>
+  <text x="74" y="266" class="body" opacity="0">4</text>
+
+  <rect x="60" y="274" width="220" height="32" class="badge-green" />
+  <text x="74" y="294" class="btxt-green">4. Live Sessions (4 Open Slots)</text>
+
+  <rect x="60" y="324" width="220" height="54" class="panel" />
+  <text x="74" y="346" class="mono">lens:production-builder</text>
+  <text x="74" y="364" class="body">Engineers &amp; Enterprise Architects</text>
+
+  <rect x="60" y="388" width="220" height="54" class="panel" />
+  <text x="74" y="410" class="mono">lens:workflow-operator</text>
+  <text x="74" y="428" class="body">Teams automating manual tasks</text>
+
+  <rect x="60" y="452" width="220" height="54" class="panel" />
+  <text x="74" y="474" class="mono">lens:technical-creator</text>
+  <text x="74" y="492" class="body">Music, Visuals &amp; GenCreators</text>
+
+  <rect x="60" y="516" width="220" height="76" class="panel-gold" />
+  <text x="74" y="538" class="mono">role:author-faculty</text>
+  <text x="74" y="556" class="mono">cohort:founding-100 / council</text>
+  <text x="74" y="574" class="body">Mindvalley Authors, Profs &amp; Peers</text>
+
+  <!-- Column 2: 5 Access Groups (Each With Academy + Room) -->
+  <rect x="356" y="106" width="520" height="506" class="panel-gold" />
+  <text x="378" y="136" class="h2">2. Five Secret Access Groups (13 Dedicated Slots = Clean Sidebars)</text>
+
+  <!-- AG 1 -->
+  <rect x="378" y="156" width="476" height="78" class="panel-blue" />
+  <text x="396" y="180" class="h2">AG 1: AI Builders &amp; Architects (3 slots)</text>
+  <text x="396" y="200" class="body">Academy: Starlight Intelligence Academy (Course · Incl. FLAGSHIP-01 &amp; ASA)</text>
+  <text x="396" y="218" class="body">Rooms: Signals + Agent Systems Lab (Secret -> AG 1 only)</text>
+
+  <!-- AG 2 -->
+  <rect x="378" y="246" width="476" height="78" class="panel" />
+  <text x="396" y="270" class="h2">AG 2: Workflow Operators (3 slots)</text>
+  <text x="396" y="290" class="body">Academy: Operator OS (Course · Synced practical workflow labs)</text>
+  <text x="396" y="308" class="body">Rooms: Active Missions + Run Receipts (Secret -> AG 2 only)</text>
+
+  <!-- AG 3 -->
+  <rect x="378" y="336" width="476" height="78" class="panel" />
+  <text x="396" y="360" class="h2">AG 3: Music &amp; GenCreators (2 slots)</text>
+  <text x="396" y="380" class="body">Academy: Music Academy (Course · 92 vs 104 BPM + 4-Stem Kit)</text>
+  <text x="396" y="398" class="body">Rooms: Creator Studio / Take Critique (Secret -> AG 3 only)</text>
+
+  <!-- AG 4 -->
+  <rect x="378" y="426" width="476" height="78" class="panel" />
+  <text x="396" y="450" class="h2">AG 4: Invited Authors &amp; Faculty (2 slots + Reserve Growth)</text>
+  <text x="396" y="470" class="body">Academy: Author Co-Creation Sandbox Course (100% Author IP)</text>
+  <text x="396" y="488" class="body">Room: Lab Partners (Secret -> Mindvalley Authors &amp; Professors)</text>
+
+  <!-- AG 5 -->
+  <rect x="378" y="516" width="476" height="78" class="panel" />
+  <text x="396" y="540" class="h2">AG 5: Founding Council &amp; Salons (3 slots)</text>
+  <text x="396" y="560" class="body">Rooms: Observatory + Council Chamber (Chat) + Dream 100</text>
+  <text x="396" y="578" class="body">Purpose: Amsterdam Salons, Venture Receipts &amp; Rova 2027 Cohort</text>
+
+  <!-- Column 3: Reserve Faculty Academies & Capacity Ledger -->
+  <rect x="932" y="106" width="228" height="506" class="panel-green" />
+  <text x="952" y="136" class="h2">3. Growth Capacity (30 Cap)</text>
+  <text x="952" y="160" class="body">Business Plan Ceiling: 30 spaces</text>
+  <text x="952" y="178" class="body">(In Circle, 1 Course = 1 space slot)</text>
+
+  <rect x="952" y="200" width="188" height="92" class="panel" />
+  <text x="966" y="224" class="h2">Active Layout: 17 / 30</text>
+  <text x="966" y="244" class="body">Open Lobby: 4 spaces</text>
+  <text x="966" y="262" class="body">5 Secret AGs: 13 spaces</text>
+  <text x="966" y="280" class="btxt-green">Reclaimed at $0 cost</text>
+
+  <rect x="952" y="310" width="188" height="176" class="panel-gold" />
+  <text x="966" y="334" class="h2">13 Free Reserve Slots</text>
+  <text x="966" y="356" class="body">Dedicated Academies for:</text>
+  <text x="966" y="376" class="body">- Invited Mindvalley Authors</text>
+  <text x="966" y="394" class="body">- University Prof Cohorts</text>
+  <text x="966" y="412" class="body">- Partner Research Labs</text>
+  <text x="966" y="430" class="body">- Future Domain Hubs</text>
+  <text x="966" y="456" class="btxt-gold">1 AG = 1 Own Academy</text>
+  <text x="966" y="472" class="btxt-gold">Zero $499 Scale Upgrade</text>
+
+  <rect x="952" y="502" width="188" height="90" class="panel" />
+  <text x="966" y="526" class="h2">Archive Clutter Only</text>
+  <text x="966" y="546" class="body">Duplicate Members tab,</text>
+  <text x="966" y="564" class="body">The System Map, empty</text>
+  <text x="966" y="580" class="body">Honor Wall &amp; junk stubs.</text>
+
+  <!-- Routing arrows -->
+  <line x1="300" y1="226" x2="354" y2="200" class="arrow" />
+  <line x1="300" y1="350" x2="354" y2="195" class="arrow-gold" />
+  <line x1="300" y1="415" x2="354" y2="285" class="arrow-gold" />
+  <line x1="300" y1="479" x2="354" y2="375" class="arrow-gold" />
+  <path d="M 300 540 L 328 540 L 328 465 L 354 465" class="arrow-gold" />
+  <line x1="300" y1="560" x2="354" y2="560" class="arrow" />
+
+  <line x1="876" y1="465" x2="930" y2="395" class="arrow-gold" />
+  <line x1="876" y1="220" x2="930" y2="240" class="arrow" />
+
+  <!-- Bottom note -->
+  <rect x="40" y="628" width="1120" height="72" class="panel" />
+  <text x="60" y="652" class="h2">Member Experience Result:</text>
+  <text x="60" y="672" class="body">Every purposeful room is preserved. An incoming musician sees 4 open lobby spaces + AG 3 (Music Academy + Studio); an AI builder sees 4 lobby spaces +</text>
+  <text x="60" y="690" class="body">AG 1 (SIA + Signals + Agent Systems Lab); invited Mindvalley authors get their own isolated Access Group + Academy course inside the 30-space cap.</text>
+</svg>

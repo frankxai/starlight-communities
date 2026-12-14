@@ -18,17 +18,17 @@ Nothing in this audit fabricates members, engagement metrics, or outcomes. All q
 1. **19 open spaces for 0 members makes a quiet room look fragmented.** Every benchmark community that scales cleanly (`fast.ai`, Hugging Face Discord/Learn, Startup School) opens with 3 to 5 clear public rooms and gates specialized working rooms cleanly by interest or cohort.
 2. **Duplicate purpose across adjacent spaces.** `The System Map`, `Observatory`, `Honor Wall`, and `Run Receipts` were forced to justify separate rooms even when members have zero shared context yet.
 
-### Proposed Consolidation (Human-Gated; No Circle Edits Executed)
-- **Public Lobby (4 Open spaces):**
-  1. `Welcome to Starlight` (orientation, member start guide, weekly clinic schedule)
-  2. `Introductions` (who you are and what you are building)
-  3. `Field Notes & Signals` (merged practical tutorials, debugging notes, and dated AI ecosystem observations)
-  4. `Live Sessions` (monthly Amsterdam salons, community sprints, and Q&A calls)
-- **Focused Tracks & Labs (Access-Group Gated / Secret until opted in):**
-  - Merge `Active Missions`, `Run Receipts`, and `Operator OS` into a single **Agent Systems Lab** group unlocked when a learner starts a guided track.
-  - Keep `Starlight Intelligence Academy` + `Music Academy` scoped under `Courses`, unlocked per enrolled track.
-  - Reserve `Lab Partners` / `Author & Faculty` cleanly for invited educators once real sessions begin.
-  - Archive stale/empty duplicate slots (e.g., `Honor Wall`, redundant lobby pages) to recover space capacity well below `30 / 30`.
+### Proposed Keep-and-Gate Multi-Academy Architecture (Human-Gated; No Circle Edits Executed)
+Do NOT delete purposeful rooms (`Observatory`, `Lab Partners`, `Council Chamber`, `Operator OS`, `Dream 100`). Flip specialist rooms from `Open` to **Secret (Access-Group gated)** so every group has its own dedicated **Academy Course + working spaces** (`17` used + `13` free reserve slots for invited Mindvalley author/professor Academies inside the `30/30` cap — see [multi-academy-access-groups.svg](file:///C:/Users/frank/starlight/worktrees/starlight-communities-quality-recovery/docs/circle/assets/multi-academy-access-groups.svg) and [FRANK_1CLICK_APPROVAL_SHEET_2026-12-14.md](file:///C:/Users/frank/starlight/worktrees/starlight-communities-quality-recovery/docs/circle/FRANK_1CLICK_APPROVAL_SHEET_2026-12-14.md)):
+
+- **Public Open Lobby (`4` Open spaces):** `Welcome to Starlight`, `Introductions`, `Field Notes`, `Live Sessions`.
+- **5 Secret Access Groups (`13` Slots, each paired with an Academy):**
+  - `AG 1 (AI Builders & Architects)`: `Starlight Intelligence Academy` + `Signals` + `Agent Systems Lab`
+  - `AG 2 (Workflow Operators)`: `Operator OS` + `Active Missions` + `Run Receipts`
+  - `AG 3 (Music & GenCreators)`: `Music Academy` + `Creator Studio / Take Critique`
+  - `AG 4 (Invited Authors & Faculty)`: `Lab Partners` + `Author Co-Creation Sandbox Course`
+  - `AG 5 (Founding Council & Salons)`: `Observatory` + `Council Chamber` + `Dream 100`
+- **Archive empty/duplicate placeholders only (`13` Reserve Slots Reclaimed):** `Members` duplicate tab, standalone `The System Map`, empty `Honor Wall`, and unused test stubs — opening `13` dedicated Academy slots at `$0` extra spend while disabling top-nav `Leaderboard`.
 
 ---
 
