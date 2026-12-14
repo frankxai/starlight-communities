@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" width="1120" height="680" role="img" aria-labelledby="gateway-title gateway-desc">
+  <title id="gateway-title">Starlight Multi-Domain Cache and Entitlement Gateway Architecture</title>
+  <desc id="gateway-desc">Architecture showing five allowlisted web domains reading from an edge TTL cache with stale fallback and an entitlement guard that blocks live Headless calls while MAU quota is 0 out of 0 and enforces a 5000 monthly Admin API circuit breaker.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0F1115; }
+      .panel { fill: #171A21; stroke: #2C3240; stroke-width: 1.5; rx: 12; }
+      .panel-accent { fill: #1B1F27; stroke: #D49B35; stroke-width: 1.8; rx: 12; }
+      .panel-warn { fill: #23191B; stroke: #D96B52; stroke-width: 1.8; rx: 12; }
+      .panel-ok { fill: #15221C; stroke: #48A87A; stroke-width: 1.8; rx: 12; }
+      .h1 { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 20px; font-weight: 700; fill: #F4F1EA; }
+      .h2 { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 14px; font-weight: 700; fill: #F4F1EA; letter-spacing: 0.02em; }
+      .body { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-size: 12.5px; fill: #C8C4BA; }
+      .mono { font-family: 'JetBrains Mono', 'Consolas', monospace; font-size: 11.5px; fill: #E7DEC8; }
+      .badge-amber { fill: #2B2212; stroke: #D49B35; stroke-width: 1; }
+      .badge-red { fill: #2E1717; stroke: #D96B52; stroke-width: 1; }
+      .badge-green { fill: #13281E; stroke: #48A87A; stroke-width: 1; }
+      .badge-text-amber { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; fill: #F3C468; }
+      .badge-text-red { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; fill: #F59681; }
+      .badge-text-green { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; fill: #7BE0AF; }
+      .arrow { stroke: #7C879B; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-amber { stroke: #D49B35; stroke-width: 2; fill: none; marker-end: url(#arrowhead-amber); }
+      .arrow-dashed { stroke: #D96B52; stroke-width: 1.8; stroke-dasharray: 6 5; fill: none; marker-end: url(#arrowhead-red); }
+    </style>
+    <marker id="arrowhead" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#7C879B" />
+    </marker>
+    <marker id="arrowhead-amber" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#D49B35" />
+    </marker>
+    <marker id="arrowhead-red" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#D96B52" />
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1120" height="680" rx="14" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="h1">Cache-Aware, Entitlement-Gated Community Gateway (Verified 2026-12-14)</text>
+  <text x="40" y="72" class="body">Eliminates redundant Admin API calls (458/5,000 used) and fails closed while Headless MAU quota reads 0/0</text>
+
+  <!-- Column 1: Surfaces -->
+  <rect x="40" y="108" width="270" height="390" class="panel" />
+  <text x="60" y="138" class="h2">1. Surface Origins (5 Headless Slots)</text>
+  <rect x="60" y="158" width="230" height="44" class="panel" />
+  <text x="74" y="177" class="mono">starlightintelligence.ai</text>
+  <text x="74" y="193" class="body">Read-only public status &amp; events</text>
+
+  <rect x="60" y="212" width="230" height="44" class="panel" />
+  <text x="74" y="231" class="mono">starlightintelligence.academy</text>
+  <text x="74" y="247" class="body">Course map &amp; lab readiness</text>
+
+  <rect x="60" y="266" width="230" height="44" class="panel" />
+  <text x="74" y="285" class="mono">frankx.ai · gencreator.ai</text>
+  <text x="74" y="301" class="body">Editorial &amp; Music Academy links</text>
+
+  <rect x="60" y="320" width="230" height="44" class="panel" />
+  <text x="74" y="339" class="mono">vibeclubs.ai</text>
+  <text x="74" y="355" class="body">Monthly Amsterdam &amp; Rova waitlist</text>
+
+  <rect x="60" y="388" width="230" height="90" class="panel-ok" />
+  <text x="74" y="410" class="h2">Native Campus (Active Now)</text>
+  <text x="74" y="430" class="mono">starlight-intelligence.circle.so</text>
+  <text x="74" y="448" class="body">Zero Headless MAU consumption</text>
+  <text x="74" y="464" class="body">Supabase Auth staged independently</text>
+
+  <!-- Column 2: Gateway Guard + Cache -->
+  <rect x="370" y="108" width="360" height="472" class="panel-accent" />
+  <text x="392" y="138" class="h2">2. Multi-Domain Community Gateway</text>
+
+  <rect x="392" y="158" width="316" height="94" class="panel" />
+  <text x="408" y="182" class="h2">Origin &amp; Entitlement Guard</text>
+  <text x="408" y="202" class="body">- Rejects unapproved origins (arcanea, unknown)</text>
+  <text x="408" y="220" class="body">- Checks live entitlement: headlessMauLimit</text>
+  <rect x="408" y="228" width="212" height="18" rx="4" class="badge-red" />
+  <text x="416" y="241" class="badge-text-red">0/0 MAU -&gt; HEADLESS BLOCKED</text>
+
+  <rect x="392" y="270" width="316" height="122" class="panel-ok" />
+  <text x="408" y="294" class="h2">TTL Cache + Coalescing + Stale Fallback</text>
+  <text x="408" y="314" class="body">- Fresh TTL: 15 min (courses, public events, spaces)</text>
+  <text x="408" y="332" class="body">- Stale fallback window (on error/cutoff): 6 hours</text>
+  <text x="408" y="350" class="body">- Single-flight dedupe collapses concurrent hits</text>
+  <rect x="408" y="362" width="236" height="20" rx="4" class="badge-green" />
+  <text x="416" y="376" class="badge-text-green">COALESCES CONCURRENT READS</text>
+
+  <rect x="392" y="410" width="316" height="148" class="panel" />
+  <text x="408" y="434" class="h2">Admin API Monthly Budget Breaker</text>
+  <text x="408" y="454" class="body">Monthly allowance: 5,000 req (Business $219/mo)</text>
+  <text x="408" y="472" class="body">Current cycle (Nov 26 - Dec 26): 458 used (9.2%)</text>
+  <text x="408" y="490" class="body">- Warn threshold: 70% (3,500 req/mo)</text>
+  <text x="408" y="508" class="body">- Atomic 85% cutoff (4,250 req/mo)</text>
+  <rect x="408" y="524" width="250" height="20" rx="4" class="badge-amber" />
+  <text x="416" y="538" class="badge-text-amber">BLOCKS OVERAGE FEES ($5 / 1k REQ)</text>
+
+  <!-- Column 3: Circle & Supabase Planes -->
+  <rect x="800" y="108" width="280" height="224" class="panel" />
+  <text x="820" y="138" class="h2">3. Circle Upstream Control Plane</text>
+  <text x="820" y="162" class="mono">Admin API v2 + Circle MCP</text>
+  <text x="820" y="182" class="body">Server-only sync &amp; draft staging</text>
+  <text x="820" y="200" class="body">Zero client-side tokens allowed</text>
+  <rect x="820" y="218" width="240" height="44" class="panel-warn" />
+  <text x="832" y="237" class="mono">Headless Member API (0/0 MAU)</text>
+  <text x="832" y="253" class="body">Disabled until billing + ToS cleared</text>
+  <rect x="820" y="272" width="240" height="40" class="panel" />
+  <text x="832" y="290" class="mono">Circle AI Credits: 4,220 / 7,198</text>
+  <text x="832" y="305" class="body">Pilot spent 130/200 | Reset Dec 26</text>
+
+  <rect x="800" y="362" width="280" height="142" class="panel" />
+  <text x="820" y="392" class="h2">4. Canonical Estate &amp; Auth</text>
+  <text x="820" y="414" class="body">- Git SSOT: modules, lessons, SVG specs</text>
+  <text x="820" y="432" class="body">- Supabase Auth: decoupled member SSO</text>
+  <text x="820" y="450" class="body">- Cloudflare KV / Cache: production store</text>
+  <text x="820" y="468" class="body">- Whop EUR (human-gated Stage 1)</text>
+  <text x="820" y="486" class="body">- Arcanea &amp; Rova kept isolated</text>
+
+  <!-- Arrows -->
+  <line x1="310" y1="240" x2="368" y2="240" class="arrow-amber" />
+  <line x1="730" y1="190" x2="798" y2="190" class="arrow" />
+  <line x1="730" y1="238" x2="798" y2="238" class="arrow-dashed" />
+  <!-- Route budget breaker up to Circle Upstream Control Plane (Box 3) rather than Box 4 -->
+  <path d="M 730 460 L 764 460 L 764 292 L 798 292" class="arrow-amber" />
+
+  <!-- Bottom note -->
+  <rect x="40" y="604" width="1040" height="52" class="panel" />
+  <text x="60" y="627" class="h2">Fail-Closed Contract (src/multi-domain-gateway.ts):</text>
+  <text x="60" y="644" class="body">If Headless MAU = 0/0 or monthly Admin API budget &gt;= 85%, requests never leak to upstream paid calls. Sites render verified cached snapshots + native Circle links.</text>
+</svg>
