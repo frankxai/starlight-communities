@@ -1,12 +1,29 @@
 # External Reference Library & Derived Editorial Principles
 
+**Version:** `2.0.0`  
 **Compiled:** 2026-12-14  
-**Status:** Evidence-backed editorial & pedagogy benchmark for Starlight Intelligence, Starlight Intelligence Academy, FrankX, GenCreator, VibeClubs, Agentic Income, and Arcanea.  
+**Changelog:**  
+- `v2.0.0 (2026-12-14)`: Grouped into the 5 canonical categories (AI Labs, Educational Organizations, Product Companies, Founder Essays, Successful Communities) and added Vercel Next.js Learn (`1.13`), Paul Graham *Write Simply* (`1.14`), fast.ai Discourse Forums (`1.15`), and Hugging Face Hub Pull Requests & Discussions (`1.16`).
+- `v1.0.0 (2026-12-14)`: Initial 12 primary benchmark organizations and 10 derived Starlight editorial principles.
+
+**Status:** Versioned, evidence-backed editorial & pedagogy benchmark for Starlight Intelligence, Starlight Intelligence Academy, FrankX, GenCreator, VibeClubs, Agentic Income, Anime Legends, and Arcanea.  
 **Rule:** Study mechanisms and structure. Do not imitate another organization's signature metaphors or house voice.
 
 ---
 
-## 1. Benchmark Organizations (12 Primary Sources Retrieved 2026-12-14)
+## Index by Organization Type
+
+| Category | Benchmark Sources Included | Core Structural Mechanism |
+|---|---|---|
+| **1. AI Labs** | Anthropic Engineering (`1.1`), OpenAI Academy (`1.2`), Google DeepMind (`1.3`), Hugging Face Learn (`1.4`) | Dated living corrections, role-first doors, problem-first headlines, runnable multi-framework sandboxes |
+| **2. Educational Organizations** | DeepLearning.AI (`1.5`), fast.ai (`1.6`), Reforge Artifacts (`1.7`) | Zero-friction scoped labs, whole-game top-down coding, practitioner work-product artifacts |
+| **3. Product Companies** | Linear Method (`1.9`), Stripe Press & Docs (`1.10`), Vercel Next.js Learn (`1.13`) | Anti-jargon clarity, human+machine dual ergonomics (`/llms.txt`), build-one-app progressive chapters |
+| **4. Founder Essays** | Y Combinator Startup School (`1.8`), Every (`1.11`), Paul Graham (`1.14`) | Direct plain English, signed first-person tool tests, stripping pretense to transmit ideas cleanly |
+| **5. Successful Communities** | The Creative Independent (`1.12`), fast.ai Forums (`1.15`), Hugging Face Hub Discussions (`1.16`) | Process-first creator respect, searchable Discourse moderation norms, artifact-attached PR/discussion threads |
+
+---
+
+## 1. Benchmark Organizations (16 Primary Sources Retrieved 2026-12-14)
 
 ### 1.1 Anthropic Engineering
 - **Exact URLs:**
@@ -153,6 +170,54 @@
 - **Why it works:** Creators open up honestly when the room treats creative work as real labor and craft rather than "content generation velocity."
 - **What transfers to Starlight:** Model `Introductions`, `Music Academy`, `GenCreator`, and `Author/Faculty` spaces after TCI's calm respect for real craft and creative struggles.
 - **What NOT to copy:** Anti-technical minimalism where software engineers explicitly came to read schemas and code.
+
+### 1.13 Vercel / Next.js Learn *(Added in v2.0.0)*
+- **Exact URL:** `https://nextjs.org/learn`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** Web developers progressing from React foundations to shipping a full-stack Next.js App Router dashboard with Postgres, streaming, Server Actions, and authentication.
+- **Editorial & educational principles demonstrated:**
+  - **One coherent capstone build:** Sixteen short, sequential chapters expand the same real application step by step rather than building disconnected toy widgets.
+  - **Clean prerequisite split:** Separates optional *React Foundations* fundamentals from the main App Router track so experienced engineers skip straight to routing and streaming.
+  - **Inline verification checkpoints:** Keeps quick knowledge checks adjacent to the files learners just edited.
+- **Why it works:** Learners understand *why* caching, error boundaries, and auth gates exist because they watch their own dashboard break or slow down before fixing it.
+- **What transfers to Starlight:** Build Flagship Academy tracks around one progressively upgraded codebase (`starter/` -> tested solution -> live route) with optional prerequisite primers separated cleanly outside the main path.
+- **What NOT to copy:** Assuming every educational domain maps linearly to a multi-week full-stack SaaS build.
+
+### 1.14 Paul Graham Essays (*"Write Simply"*, `2021`) *(Added in v2.0.0)*
+- **Exact URL:** `https://paulgraham.com/` (essay *"Write Simply"*, March 2021)
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** Founders, programmers, and writers deciding how to express complex ideas cleanly on the open web.
+- **Editorial & educational principles demonstrated:**
+  - **Idea transmission over lexical signaling:** Every word the reader spends decoding pompous syntax or decorative vocabulary steals attention from the actual idea.
+  - **Simple prose exposes hollow claims:** Stripping ornate framing forces weak arguments into plain sight where the author has to repair them or cut them.
+  - **Global readability by default:** Clear everyday English serves international builders whose conceptual grasp far exceeds ornate idioms.
+- **Why it works:** Experienced readers equate direct, unpretentious phrasing with clarity of thought and distrust inflated vocabulary as masking weak evidence.
+- **What transfers to Starlight:** Enforce plain sentence structure as an intellectual standard, especially on technical notes and commercial guides for global learners.
+- **What NOT to copy:** Stripping narrative atmosphere where deliberate storytelling is the product (such as Arcanea or Anime Legends creative doors).
+
+### 1.15 fast.ai Course Forums *(Added in v2.0.0)*
+- **Exact URL:** `https://forums.fast.ai/`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** Practical learners debugging installations, GPU memory limits, and project experiments alongside peers and course staff.
+- **Editorial & educational principles demonstrated:**
+  - **Search-before-ask culture:** Directs newcomers to check existing reproducible troubleshooting threads before spawning duplicate questions.
+  - **Quiet Discourse flagging over public flame wars:** Instructs members not to argue with derailers in thread but to flag for moderator triage.
+  - **Course-unit synchronization:** Organizes discussions around exact lesson numbers and working notebooks rather than vague channel names.
+- **Why it works:** High-signal engineering forums survive growth only when repeatable debugging threads accumulate searchable solutions instead of scrolling away in chat.
+- **What transfers to Starlight:** Anchor Circle technical discussion rooms cleanly to flagship modules and field guides, keeping long-form troubleshooting threads separate from social chat rooms.
+- **What NOT to copy:** Requiring strict forum search choreography inside welcoming member-introduction lounges.
+
+### 1.16 Hugging Face Hub Pull Requests & Discussions *(Added in v2.0.0)*
+- **Exact URL:** `https://huggingface.co/docs/hub/repositories-pull-requests-discussions`
+- **Retrieval date:** 2026-12-14
+- **Intended audience & purpose:** Model builders, dataset maintainers, and community contributors proposing concrete improvements directly inside repository tabs.
+- **Editorial & educational principles demonstrated:**
+  - **Unified artifact + conversation tab:** Pull Requests and Discussions sit side by side on the exact model, dataset, or demo repository they reference rather than in disconnected chat silos.
+  - **Zero-fork low-friction contribution:** Removes heavy ceremony when fixing model card gaps, missing licenses, or evaluation caveats.
+  - **Programmatic + visual parity:** Every discussion or PR state is inspectable both in UI and cleanly scripted via `huggingface_hub`.
+- **Why it works:** Community contribution stays grounded in inspectable files (configs, model cards, benchmarks) instead of abstract debate.
+- **What transfers to Starlight:** Attach Academy clinics, prompt reviews, and skills audits directly to concrete repository artifacts, PR SHAs, and reproducible diffs.
+- **What NOT to copy:** Exposing raw commit diffs inside beginner or creator rooms without plain-language orientation.
 
 ---
 
