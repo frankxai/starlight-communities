@@ -8,15 +8,15 @@ All billing, API, space, and credit figures below were verified live in BrowserO
 
 | Dimension | Verified Live Measurement | Limits & Overage Mechanics |
 | --- | --- | --- |
-| **Subscription Plan** | **Circle Business** (`$219/mo` list; next invoice shows `$109.50` due `Dec 26, 2026` with active discount) | Includes Workflows, Custom Profile Fields, Bots, Circle APIs & MCP, Branded Emails, Remove Circle Branding. Does NOT include Scale AI Inbox/AI Workflows/Avatars/Custom SSO (`$499/mo` or `$419/mo` annual). |
-| **Billing Cycle** | `Nov 26, 2026` to `Dec 26, 2026` | Monthly charges calculated at cycle end. |
-| **Spaces** | **`30 / 30` used** (`No more spaces available`) | Hard cap reached (`19 open`, `7 private`, `2 secret`, `2 draft` across `13 space groups`, `3 access groups`). Extra spaces cost `$20 / 10 spaces` only if not consolidated; consolidating duplicates is preferred first. |
-| **Admin API Requests** | **`458 / 5,000` requests used** (`9.2%`) | `$0.00` current overage. Overages billed at `$5 per 1,000 requests`. |
-| **Active API Tokens** | `4` active on `settings/api`: `MCP: ChatGPT` (Admin v2, Dec 14), `MCP: Claude Code (circle-mcp)` (Admin v2, Dec 14), `MCP: Codex` (Admin v2, Nov 22), `Zapier` (Never used). | Keep all Admin v2 tokens server-side only. Revoke unused `Zapier` token only with Frank approval. |
+| **Subscription Plan** | **Circle Business** (see Circle's current pricing page for active rates and bundles) | Workspace account snapshot (`2026-12-14`): includes Workflows, Custom Profile Fields, Bots, Circle APIs & MCP, Branded Emails, Remove Circle Branding. Scale tier features (AI Inbox, AI Workflows, Avatars, Custom SSO) are excluded. |
+| **Billing Cycle** | Active monthly billing cycle (renewed monthly) | Monthly usage charges calculate at cycle end. |
+| **Spaces** | **`30 / 30` used** (`No more spaces available`) | Hard cap reached (`19 open`, `7 private`, `2 secret`, `2 draft` across `13 space groups`, `3 access groups`). Consolidating duplicate spaces is preferred before purchasing extra space add-ons (confirm current add-on pricing in workspace billing). |
+| **Admin API Requests** | **`458 / 5,000` requests used** (`9.2%`) | `0` overage reported on `2026-12-14`; confirm current overage schedule in Circle's billing documentation. |
+| **Active API Tokens** | `4` active server-side Admin v2/integration tokens tracked internally on `2026-12-14` | Keep all Admin v2 tokens server-side only (`process.env`); audit and revoke unused tokens only with owner approval. |
 | **Email Hub** | `1 / 100 contacts` (`$0`) | Free up to 100 contacts. |
 | **Live Stream Hours / Admins** | `0 / 15` hours; `1 / 5` admins; `0 / 15` moderators | Plenty of headroom. |
 | **Headless Member API** | **`0 out of 0 unique active users/month`**; `0 / 5 Headless API domains` configured | See Section 2 below for root cause & resolution path. |
-| **Circle AI Credits (Pre-Pilot Baseline)** | **`4,350` remaining of `7,198`** (`2,848` used) | Breakdown verified on `/settings/billing`: **`2,500` Business plan credits** (reset in 12 days on `Dec 26, 2026`) + **`1,850` rollover credits** (`2,500` pool rolled over, expires in 12 days on `Dec 26, 2026`). Add-on packs run `~$10 / 1,000` extra credits; unused monthly credits expire at reset. |
+| **Circle AI Credits (Pre-Pilot Baseline)** | **`4,350` remaining of `7,198`** (`2,848` used) | Workspace snapshot on `2026-12-14`: `2,500` monthly plan credits + `1,850` rollover credits expiring at cycle reset (confirm current add-on credit pack rates in Circle billing). |
 
 ---
 
@@ -24,7 +24,7 @@ All billing, API, space, and credit figures below were verified live in BrowserO
 
 Why does `https://starlight-intelligence.circle.so/settings/developers` show an active **Headless API domains** box (`Add up to 5 frontend domains that can make requests to Circle's Headless Member API`) while the account quota reads **`0 out of 0 unique active users/month`**?
 
-1. **Published vs Provisioned Account State:** Circle's public Business pricing specifies `100` included Headless MAUs (with `$0.50/MAU` overage, counting unique authenticated members interacting via Headless endpoints each cycle while excluding token refresh/revoke). However, on `/settings/billing`, this specific grandfathered/discounted `$219/mo` Business subscription lists **`Add-ons: You have no add-ons`** and omits Headless MAUs from `Usage detail`, producing `0/0` in developer metrics.
+1. **Published vs Provisioned Account State:** Circle's public Business documentation describes `100` included Headless MAUs per billing cycle (confirm current overage rates directly on Circle's pricing docs). On this workspace's `/settings/billing` snapshot (`2026-12-14`), **`Add-ons: You have no add-ons`** is shown and Headless MAUs are omitted from `Usage detail`, producing `0/0` in developer metrics.
 2. **Contractual / Terms Boundary Already Flagged in Repo:** Per `starlight-intelligence-academy:docs/community/platform-decision.md`, Circle's Creator Terms also restrict commercial multi-application API embedding without explicit clearance.
 3. **Human-Gated Resolution Steps (Before Writing Client-Side Headless Code):**
    - Ask Circle Support (via `/settings/billing` support link) to confirm whether provisioning the standard `100` Business MAUs requires toggling/migrating the grandfathered Business SKU, and request written clarity on multi-brand frontend integration.
@@ -40,11 +40,11 @@ Why does `https://starlight-intelligence.circle.so/settings/developers` show an 
 
 ## 3. Cache-Aware, Entitlement-Aware Multi-Domain Gateway Architecture
 
-Diagram: [multidomain-cache-gateway.svg](file:///C:/Users/frank/starlight/worktrees/starlight-communities-quality-recovery/docs/circle/assets/multidomain-cache-gateway.svg)  
-Tested implementation: [src/multi-domain-gateway.ts](file:///C:/Users/frank/starlight/worktrees/starlight-communities-quality-recovery/src/multi-domain-gateway.ts) & [test/multi-domain-gateway.test.ts](file:///C:/Users/frank/starlight/worktrees/starlight-communities-quality-recovery/test/multi-domain-gateway.test.ts)
+Diagram: [multidomain-cache-gateway.svg](assets/multidomain-cache-gateway.svg)  
+Tested implementation: [src/multi-domain-gateway.ts](../../src/multi-domain-gateway.ts) & [test/multi-domain-gateway.test.ts](../../test/multi-domain-gateway.test.ts)
 
 ### Key Design Mechanics (Why We Avoid API Request Bloat)
-Earlier in the week, running direct MCP/API polls consumed `458 / 5,000` Admin API requests before even opening to members. On a real multi-domain frontend, un-cached page renders would blow through `5,000` requests in a single busy weekend and trigger `$5 / 1,000` overages. The gateway prevents this structurally:
+Earlier in the week, running direct MCP/API polls consumed `458 / 5,000` Admin API requests before even opening to members. On a real multi-domain frontend, un-cached page renders would exhaust the `5,000`-request allowance in a single busy weekend and trigger overage billing. The gateway prevents this structurally:
 
 1. **Zero Client-Side Admin API Calls:** Only server-side sync jobs or CLI audits touch Admin API v2 (`Authorization: Token ...` held solely in environment secrets).
 2. **TTL Cache, Stale Fallback & Single-Flight Coalescing:** Public reads (upcoming events, course directory, open space list) cache for `15 minutes` fresh, coalesce concurrent cache misses across `starlightintelligence.ai`, `frankx.ai`, and `vibeclubs.ai` onto a single upstream call (`1` request instead of `N`), and fall back to cached data up to `6 hours` old on upstream errors or budget cutoffs. (Production serverless/edge workers will back this adapter with shared Cloudflare KV/Cache storage so state does not stay isolated in per-process memory.)
@@ -66,7 +66,7 @@ Earlier in the week, running direct MCP/API polls consumed `458 / 5,000` Admin A
 
 - **Pre-pilot verified balance (`2026-12-14`, before Turn 1):** `4,350` remaining of `7,198` (`2,848` used; `2,500` Business plan + `1,850` rollover, resetting/expiring `Dec 26, 2026`).
 - **Pilot Turn 1 action (Draft only, zero publish, zero email notifications):**
-  - Updated existing Circle AI project instructions (`https://starlight-intelligence.circle.so/ai/projects/cbe7b7c3-0136-417c-a40c-1a93d9abea4e`) to enforce the Starlight Editorial Constitution (`0` credits for instructions modal save).
+  - Updated the workspace Circle AI project instructions in Circle settings to enforce the Starlight Editorial Constitution (`0` credits for instructions modal save).
   - Executed one bounded Circle AI calibration edit on existing Draft post `https://starlight-intelligence.circle.so/c/welcome-to-starlight/start-here-your-48-hour-arrival-path` (`Welcome to Starlight`), replacing title and body with plainspoken human onboarding copy while preserving `Post in draft mode`.
 - **Post-pilot settled balance (`2026-12-14`, verified live on `/settings/billing`):** `4,220` remaining of `7,198` (`2,978` used; `2,500` Business plan + `1,720` rollover).
 - **Exact pilot spend:** **`130` credits** (well within the `<= 200` cap; pilot stopped cleanly after Turn 1 so additional credits remain preserved for review).

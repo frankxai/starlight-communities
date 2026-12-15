@@ -245,7 +245,7 @@
 - **What NOT to copy:** Heavy custom WebGL/physics engine engineering on routine weekly blog posts where static crisp SVG diagrams teach cleanly in a fraction of the build budget.
 
 ### 1.19 Josh W. Comeau (*Interactive CSS & React Guides*) *(Added in v2.1.0)*
-- **Exact URL:** `https://www.joshwcomeau.com/css/interactive-guide-to-css-transitions/`
+- **Exact URL:** `https://www.joshwcomeau.com/animation/css-transitions/`
 - **Retrieval date:** 2026-12-14
 - **Intended audience & purpose:** JavaScript developers building front-end interfaces who want intuitive mastery over layout algorithms, timing functions (`cubic-bezier`, `linear()`), and accessible motion.
 - **Editorial & educational principles demonstrated:**
