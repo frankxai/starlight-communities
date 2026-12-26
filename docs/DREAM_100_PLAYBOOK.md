@@ -1,108 +1,62 @@
-# Dream 100 Playbook
+# Frontier Ecosystem & Peer Dream 100 Playbook
 
-This playbook outlines the strategic approach for engaging the "Dream 100" targets across our four primary verticals: AI, Tech, Creators, and Gaming. The goal is to move beyond transactional networking and foster deep, mutually beneficial relationships that align with the high-status positioning of the Arcanea, Starlight, and GenCreator portfolios.
+**Updated:** 26 December 2026  
+**Standard:** Artifact-first reciprocity, peer engineering register, zero cold-DM fluff.
 
-## Philosophy
-The core tenet of this playbook is **Value Before Asks**. High-value targets are bombarded daily. To stand out, our outreach must be hyper-curated, psychologically resonant, and impeccably timed. We are not asking for their time; we are offering leverage, unique insights, and alignment with their ultimate goals.
+## Purpose
 
----
+Earlier drafts of this playbook listed generic outreach templates aimed at unreachable celebrity executives. That approach wastes founder focus and damages brand credibility.
 
-## 1. AI Researchers & Executives
-
-**Target Archetypes:** Chief AI Scientists, AI Lab CEOs, High-Level Researchers (e.g., Sam Altman, Demis Hassabis, Fei-Fei Li).
-
-### Psychological Hooks
-*   **The Frontier of Knowledge:** AI leaders are obsessed with what's next (AGI, new architectures, scaling laws).
-*   **Impact and Legacy:** They want their work to positively shape humanity's trajectory.
-*   **Safety and Alignment:** They are deeply concerned with the ethical implications and safety of their technologies.
-*   **Intellectual Sparring:** They value nuanced, highly technical, or deeply philosophical conversations over superficial praise.
-
-### Outreach Timing
-*   **Post-Paper/Model Release:** 48-72 hours after a major publication or model launch, after the initial media frenzy dies down.
-*   **Regulatory/Policy Shifts:** When major policy discussions are happening and they need platforms to articulate their stance.
-*   **Milestone Anniversaries:** Anniversaries of breakthrough papers (e.g., Attention Is All You Need).
-
-### Value Propositions
-*   **Technical Deep-Dives:** Offer a platform or format that allows them to speak to a high-signal, technical audience without dumbing it down.
-*   **Unique Datasets/Compute Access:** (If applicable) Proposing partnerships that provide them with resources they need.
-*   **Philosophical Alignment:** Positioning Arcanea/Starlight as ecosystems that deeply understand and promote safe, human-centric AI development.
-
-**Pitch Angle:** "Your recent paper on [X] solves [Y problem], but the industry is missing the implication on [Z]. We've built a framework around [Z] that aligns perfectly with your vision. Let's compare notes."
+Starlight grows through **verifiable artifacts, open benchmarks, and peer collaboration** across four real groups of builders and educators who actively ship, teach, and review agent systems every week.
 
 ---
 
-## 2. Tech Founders & Executives
+## 1. The Four Real Peer & Ecosystem Tiers (25 Named Seats Per Tier = 100)
 
-**Target Archetypes:** CEOs of decacorns, VC partners, proven builders (e.g., Brian Chesky, Melanie Perkins, Paul Graham).
+### Tier A: AI Lab DevRel, Docs & SDK Maintainers (25 seats)
+- **Who:** Engineers and developer educators maintaining Claude Code, MCP specification & reference servers, OpenAI Codex & Cookbook, Google Gemini SDK, Cloudflare Agents (`agents` SDK / Workers for Platforms), and Vercel AI SDK.
+- **What we study daily:** Release notes, breaking schema changes, context-engineering patterns, evaluation harnesses, and new protocol primitives (`Streamable HTTP + OAuth`, `MCP Apps`, `x402`).
+- **How we engage:** File reproducible upstream bug reports with minimal failing fixtures, publish clean open-source adapters (`starlight-kernel`, `@frankxai/mcp-doctor`, `packages/ax`), and cite their primary engineering docs accurately in our Operating Guides.
 
-### Psychological Hooks
-*   **Systems & Leverage:** They are builders who look for compounding returns and scalable systems.
-*   **Design & Excellence:** A deep appreciation for craft, aesthetics, and user experience.
-*   **Legacy & Philanthropy:** Moving from success to significance.
+### Tier B: Applied Evals & Multi-Agent Practitioners (25 seats)
+- **Who:** Independent practitioners and open-source authors teaching error analysis, trace inspection, deterministic guardrails, and multi-agent git workflows (such as Simon Willison, Hamel Husain, Eugene Yan, Latent Space contributors, and `promptfoo` maintainers).
+- **What we study weekly:** Failure taxonomies, binary pass/fail judge designs, cost-per-task benchmarks, and real post-mortems where agent pipelines broke in production.
+- **How we engage:** Publish our own measured failure datasets (such as the 1,466-PR self-merge audit and the 9 offline Node 24 failure replays in Multi-Agent Ops) so peers can run and critique our numbers directly.
 
-### Outreach Timing
-*   **Post-Funding / Major Milestone:** Congratulating them on a significant company milestone with a specific, insightful observation about *how* they did it.
-*   **End-of-Year Reflections:** When they are in a strategic, reflective mindset looking at the year ahead.
-*   **Product Launches:** Specifically focusing on the design or architectural elegance of their new release.
+### Tier C: Design Engineers & Developer-Commerce Leaders (25 seats)
+- **Who:** Design engineers and product-led software teams setting the visual and tactile bar (Emil Kowalski, Rauno Freiberg, Linear, Polar, Raycast, Framer, Stripe Press).
+- **What we study weekly:** Micro-interaction timing, mobile-native web physics (`100dvh`, safe-area insets, reduced-motion fallbacks), sentence-case editorial restraint, and transparent fee/pricing displays.
+- **How we engage:** Apply their published component principles cleanly, credit open-source foundations under their exact licenses, and share measured before/after UI and Agent-Experience (`AX`) audits.
 
-### Value Propositions
-*   **Peer-to-Peer Networking:** Connecting them with other non-competing, high-value founders in our network.
-*   **Operational Frameworks:** Sharing proprietary insights or systems (e.g., Arcanea's orchestration models) that they can apply to their teams.
-*   **High-Signal Audience:** Offering access to our curated community of builders and creators.
-
-**Pitch Angle:** "The design architecture of your new release reflects a shift toward [Trend]. We've been building Starlight on similar principles and have data on how creators are adopting this. Would love to share our findings with your product team."
-
----
-
-## 3. Top Creators & Influencers
-
-**Target Archetypes:** Mega-YouTubers, Productivity Gurus, Tech Reviewers (e.g., MrBeast, Marques Brownlee, Ali Abdaal).
-
-### Psychological Hooks
-*   **Exclusivity & Early Access:** They want to be the first to show their audience the next big thing.
-*   **Production Quality:** They respect high aesthetics, great storytelling, and flawless execution.
-*   **Burnout & Leverage:** Many are looking for ways to scale their businesses without scaling their personal time investment.
-
-### Outreach Timing
-*   **Pre-Embargo:** 2-4 weeks before a major launch, offering them exclusive access.
-*   **Format Shifts:** When they announce they are trying a new content format or launching a new business venture.
-*   **Algorithm Changes:** When platform shifts happen, offering them new tools to adapt.
-
-### Value Propositions
-*   **High-Retention Content:** Providing them with visually stunning, highly engaging stories or products (like GenCreator tools) that guarantee audience retention.
-*   **Behind-the-Scenes Access:** Unprecedented access to the building of our ecosystem.
-*   **Operational Leverage:** Tools or frameworks to help them transition from "creator" to "founder."
-
-**Pitch Angle:** "We are launching a new AI creative suite. We know your audience values high-end production. We want to give you exclusive early access to break the story and show them how the future of creation works."
+### Tier D: High-Activation Cohort Educators & Marketplace Operators (25 seats)
+- **Who:** Course creators, Circle campus stewards, and Whop/Notion Marketplace operators running high first-week learner activation and durable self-service digital product lines.
+- **What we study weekly:** First-week onboarding quests, peer review rubrics, embedded Whop App retention mechanics, free-guide-to-paid-kit conversion paths, and 30% affiliate partner enablement.
+- **How we engage:** Invite selected domain authors and technical educators into Circle's `Lab Partners` sandbox (`AG 4`) to co-run a bounded 60-minute build clinic backed by a runnable starter kit.
 
 ---
 
-## 4. Gaming Industry Leaders & Creators
+## 2. Weekly Absorption & Reciprocity Workflow
 
-**Target Archetypes:** Top Streamers, Game Directors, Esports Founders (e.g., Pokimane, Asmongold, Hideo Kojima).
-
-### Psychological Hooks
-*   **Community Engagement:** Their audience is their lifeblood; anything that deepens that connection is gold.
-*   **World-Building & Lore:** Deep appreciation for rich narratives, easter eggs, and immersive universes.
-*   **Competition & Mastery:** The drive to be the best and showcase high-level gameplay or business acumen.
-
-### Outreach Timing
-*   **Major Game Releases/Expansions:** When the meta is shifting and attention is peaking.
-*   **Charity Streams/Events:** Supporting their philanthropic efforts.
-*   **Industry Conferences:** Around GDC, TwitchCon, or The Game Awards.
-
-### Value Propositions
-*   **Audience Cross-Pollination:** Integrating their brand with our high-end tech/creator ecosystem.
-*   **Unique Interactive Formats:** Leveraging our AI/Tech stack to create unique stream interactions or community events.
-*   **World-Building Collaboration:** For directors/devs, offering our Arcanea lore/world-building frameworks for their next project.
-
-**Pitch Angle:** "Your community's reaction to [Recent Event] showed incredible engagement. We've developed a new interactive tool/framework that could 10x that interaction for your next charity stream. Let's build a custom integration for you."
+1. **Daily Frontier Intake (`06:30 UTC`):**
+   - **Automated CLI (lives in control-plane repo `frankxai/starlight-estate`):** When running on an estate workstation with `starlight-estate` checked out (Node 24+), run:
+     ```bash
+     node C:/Users/frank/starlight/tools/frontier-intel-absorb.mjs --live
+     ```
+     (reads `ops/frontier-intel/sources.json` and writes `ops/frontier-intel/digests/frontier-absorption-YYYY-MM-DD.{json,md}`).
+   - **Manual standalone fallback (inside `starlight-communities` without `starlight-estate`):** Inspect the six primary engineering changelogs directly (`https://www.anthropic.com/engineering`, `https://modelcontextprotocol.io/specification/draft/changelog`, `https://platform.openai.com/docs/changelog`, `https://ai.google.dev/gemini-api/docs/changelog`, `https://developers.cloudflare.com/agents/`, and `https://vercel.com/changelog`), record any newly shipped primitive or deprecated pattern with its primary URL and read date, and log peer notes matching `docs/DREAM_100_CRM_SCHEMA.json`.
+2. **Artifact First, Message Second:**
+   - Never send a message saying *"Let's compare notes"* or *"Our vision aligns."*
+   - Build or verify something useful first: a reproducible benchmark, an upstream PR fix, a cited case study, or a clean integration test.
+3. **Curriculum & Product Embed (Every Friday):**
+   - Fold verified lab updates into the 3 free Whop Harness Operating Guides (`Claude Code`, `ChatGPT & Codex`, `Gemini & Antigravity`) and the Circle `Field Notes` dispatch.
+4. **Human Gate on Outbound Messages:**
+   - Agents research, build the reciprocal artifact, and log structured notes conforming to `docs/DREAM_100_CRM_SCHEMA.json`.
+   - Every external DM, email, or guest invitation waits for Frank's personal review and send.
 
 ---
 
-## Execution Principles
+## 3. Hard Quality Rules for Outreach & Citations
 
-1.  **The 'Warm' Cold Email:** Never send a generic template. Reference a specific timestamp in a recent podcast, a footnote in their latest essay, or an obscure piece of lore from their game. Prove you've done the work.
-2.  **The Multi-Touch Campaign:** Combine Twitter/X interactions (high-signal replies, not sycophancy), LinkedIn insights, and finally, a direct email.
-3.  **The "Give" Must Hurt:** Your value proposition must be so good that it feels slightly uncomfortable to give away for free. That is the cost of entry to the Dream 100.
-4.  **Aesthetic Supremacy:** Every touchpoint—from the email formatting to the Notion page you link them to—must reflect the premium, high-value nature of the Arcanea/Starlight brand. No sloppy links, no typos.
+- **Never fabricate endorsement:** Using an author's method (Bob Moesta's four forces, April Dunford's positioning, Emil Kowalski's sheet physics, or Anthropic's context engineering) is a technical citation, never a partnership claim.
+- **Zero template variables in drafts:** Any draft containing `[X]`, `[Insert Trend]`, or generic praise fails review immediately.
+- **Specific evidence only:** Name the exact commit, paper section, changelog date, or failure case you ran on your own machine.
