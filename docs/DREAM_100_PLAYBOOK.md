@@ -29,24 +29,28 @@ Starlight grows through **verifiable artifacts, open benchmarks, and peer collab
 - **How we engage:** Apply their published component principles cleanly, credit open-source foundations under their exact licenses, and share measured before/after UI and Agent-Experience (`AX`) audits.
 
 ### Tier D: High-Activation Cohort Educators & Marketplace Operators (25 seats)
-- **Who:** Course creators, Circle campus stewards, and Whop/Notion Marketplace operators running `>50%` first-week learner activation and durable self-service digital product lines.
+- **Who:** Course creators, Circle campus stewards, and Whop/Notion Marketplace operators running high first-week learner activation and durable self-service digital product lines.
 - **What we study weekly:** First-week onboarding quests, peer review rubrics, embedded Whop App retention mechanics, free-guide-to-paid-kit conversion paths, and 30% affiliate partner enablement.
-- **How we engage:** Invite selected domain authors and technical educators into Circle's `Lab Partners` sandbox to co-run a bounded 60-minute build clinic backed by a runnable starter kit.
+- **How we engage:** Invite selected domain authors and technical educators into Circle's `Lab Partners` sandbox (`AG 4`) to co-run a bounded 60-minute build clinic backed by a runnable starter kit.
 
 ---
 
 ## 2. Weekly Absorption & Reciprocity Workflow
 
 1. **Daily Frontier Intake (`06:30 UTC`):**
-   - `tools/frontier-intel-absorb.mjs` scans official changelogs and peer dispatches.
-   - Extracts **new technical primitives** and flags **deprecated patterns** across our docs.
+   - **Automated CLI (lives in control-plane repo `frankxai/starlight-estate`):** When running on an estate workstation with `starlight-estate` checked out (Node 24+), run:
+     ```bash
+     node C:/Users/frank/starlight/tools/frontier-intel-absorb.mjs --live
+     ```
+     (reads `ops/frontier-intel/sources.json` and writes `ops/frontier-intel/digests/frontier-absorption-YYYY-MM-DD.{json,md}`).
+   - **Manual standalone fallback (inside `starlight-communities` without `starlight-estate`):** Inspect the six primary engineering changelogs directly (`https://www.anthropic.com/engineering`, `https://modelcontextprotocol.io/specification/draft/changelog`, `https://platform.openai.com/docs/changelog`, `https://ai.google.dev/gemini-api/docs/changelog`, `https://developers.cloudflare.com/agents/`, and `https://vercel.com/changelog`), record any newly shipped primitive or deprecated pattern with its primary URL and read date, and log peer notes matching `docs/DREAM_100_CRM_SCHEMA.json`.
 2. **Artifact First, Message Second:**
    - Never send a message saying *"Let's compare notes"* or *"Our vision aligns."*
    - Build or verify something useful first: a reproducible benchmark, an upstream PR fix, a cited case study, or a clean integration test.
 3. **Curriculum & Product Embed (Every Friday):**
    - Fold verified lab updates into the 3 free Whop Harness Operating Guides (`Claude Code`, `ChatGPT & Codex`, `Gemini & Antigravity`) and the Circle `Field Notes` dispatch.
 4. **Human Gate on Outbound Messages:**
-   - Agents research, build the reciprocal artifact, and log structured notes in `DREAM_100_CRM_SCHEMA.json`.
+   - Agents research, build the reciprocal artifact, and log structured notes conforming to `docs/DREAM_100_CRM_SCHEMA.json`.
    - Every external DM, email, or guest invitation waits for Frank's personal review and send.
 
 ---

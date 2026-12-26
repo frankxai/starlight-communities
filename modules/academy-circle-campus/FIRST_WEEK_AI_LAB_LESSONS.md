@@ -9,7 +9,7 @@
 
 Two coding sessions open the same repository ten minutes apart. One writes TypeScript strict checks; the other disables the linter to make its build pass. You find out when Friday's deploy breaks.
 
-Most instructions fail because they hide concrete boundaries inside 800 lines of mission prose. Coding agents weight the first 120 lines of concrete file paths, commands, and hard bans far higher than abstract advice.
+Most repository instructions fail when concrete boundaries sit buried beneath pages of mission prose. Coding agents follow explicit file paths, verification commands, and hard refusals far more reliably than abstract principles.
 
 ### 20-minute exercise
 1. Create or trim `AGENTS.md` in one repository you work in this week to **under 90 lines**.
@@ -51,7 +51,7 @@ Models from the same training family share blind spots. When the author model gr
 
 ### 20-minute exercise
 1. Take one open pull request or recent commit created by your primary coding agent (for example, Claude Code).
-2. Hand **only the exact `git diff` and the test file** — without the author's persuasive summary — to a second model family (for example, Codex `--profile review` or Gemini).
+2. Hand **only the exact `git diff` and the test file**, without the author's persuasive summary, to a second model family (for example, Codex `--profile review` or Gemini).
 3. Prompt the checker: *"Assume this change caused a regression in production. Name the most likely input or state transition that breaks it, with file and line."*
 
 ### Your run receipt
@@ -77,9 +77,9 @@ Post the 1-line fault you planted, whether your existing tests caught it, and th
 
 ## Lesson 5 (`5003596`): Load context progressively instead of dumping your vault into Turn 0
 
-You attach twelve architecture docs, five skills, and a 40-page transcript into your system prompt. Latency triples, token costs spike, and the agent ignores a critical rule on line 14.
+You attach twelve architecture docs, five skills, and a 40-page transcript into your system prompt. Latency climbs, input token usage jumps, and the agent misses a critical rule buried in the prompt.
 
-Context windows degrade well before their advertised token limit when competing instructions collide. Frontier harnesses win by keeping Turn-0 instructions small (`<= 8 KB`) and fetching domain references on demand.
+Context windows degrade well before their advertised token limit when competing instructions collide. Frontier harnesses keep Turn-0 instructions compact (`<= 8 KB`) and load domain references on demand.
 
 ### 20-minute exercise
 1. Measure the byte size of everything your coding harness loads automatically at session start (`CLAUDE.md`, `AGENTS.md`, rules, and eager MCP tool schemas).
@@ -93,9 +93,9 @@ Report your before/after Turn-0 byte count and which bloated file was eating the
 
 ## Lesson 6 (`5003597`): Strip AI prose tells before a stranger reads your page
 
-Your product works, your tests pass, and your landing page still bounces visitors in five seconds because the headline reads like generator boilerplate (`"Unleash seamless next-gen workflows — not just automation, it's orchestration"`).
+Your product works, your tests pass, and your landing page still loses visitors in five seconds because the headline reads like generator boilerplate (`"Unleash seamless next-gen workflows, not just automation, it's orchestration"`).
 
-Smart buyers recognize generator defaults instantly. If a sentence could sit unchanged on ten competitors' sites, it carries zero information.
+Experienced buyers recognize generator defaults right away. If a sentence could sit unchanged on ten competitors' sites, it carries zero information.
 
 ### 20-minute exercise
 1. Pull the first screen (headline, subhead, primary button, and first three bullets) of your current product, README, or offer page.
@@ -111,7 +111,7 @@ Post your **Before** two sentences and **After** two sentences side by side for 
 
 A prospective buyer asks ChatGPT or Claude to compare three tools in your category, including yours. Your page blocks crawlers or hides pricing inside client-rendered tabs, so the assistant quotes an outdated third-party blog instead.
 
-In 2027, your buyer's agent visits your domain before your buyer does. Sites with machine-readable `llms.txt` and JSON-LD offer facts get cited accurately at more than double the rate of opaque SPAs.
+When a buyer delegates product comparisons to an AI assistant, a plain HTTP fetch often runs without executing client-side JavaScript. Sites that expose machine-readable `llms.txt` routes and server-rendered JSON-LD offer facts give assistants verifiable primary data instead of forcing them onto third-party summaries.
 
 ### 20-minute exercise
 1. Fetch your own live homepage with `curl -sL https://yourdomain.com | head -c 8000` and check `/llms.txt` and `/robots.txt`.
